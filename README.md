@@ -1,16 +1,45 @@
-# React + Vite
+LearnMate AI – Binary Search Learning Companion
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+LearnMate AI is an AI-powered learning companion designed to teach Binary Search through guided questions, progressive hints, and step-by-step explanations.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Interactive Binary Search learning experience
+- AI-powered tutoring
+- Progressive hints to support understanding
+- Limited learning attempts to encourage independent thinking
+- Beginner-friendly interface
 
-## React Compiler
+Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Node.js
+- Express.js
+- Google Gemini API
 
-## Expanding the ESLint configuration
+Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+   
+   git clone https://github.com/YOUR_USERNAME/learnmate-ai.git
+
+2. Open the project:
+   
+   cd learnmate-ai
+
+3. Install dependencies:
+   
+   npm install
+
+4. Configure your Gemini API key in "server/.env":
+   
+   GEMINI_API_KEY=your_api_key_here
+
+5. Start the application using the configured development commands.
+
+Project Goal
+
+To make learning algorithms interactive, accessible, and concept-focused with the help of AI.
+
+Built for PromptWars × PW IOI Hackathon.
